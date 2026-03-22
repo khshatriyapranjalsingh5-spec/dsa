@@ -1,0 +1,18 @@
+#include<stdio.h>
+main(){
+    int item,i=0;
+    int arr[5]={34,56,32,78,12};
+    printf("Enter search item: ");
+    scanf("%d",&item);
+    while(i<5){
+        if(arr[i]==item){
+        printf("Item found at %d",i);
+        exit(0);
+       }
+    ++i;
+    }
+    if(i>=5){
+        printf("Item not found ");
+        exit(0);
+    }
+}2
